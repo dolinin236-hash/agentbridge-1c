@@ -77,6 +77,10 @@ MCP-клиент ──stdio/HTTPS──► AgentBridge ──GET + X-Bridge-Tok
 
 Файл [llms-install.md](llms-install.md) — краткая инструкция для ИИ-агентов, которые устанавливают сервер.
 
+## Каталоги MCP
+
+[![AgentBridge 1C MCP server](https://glama.ai/mcp/servers/dolinin236-hash/agentbridge-1c/badges/score.svg)](https://glama.ai/mcp/servers/dolinin236-hash/agentbridge-1c)
+
 ## Лицензия
 
 Проприетарное ПО: бесплатно до 200 вызовов в месяц, далее — по подписке. Подробности в [LICENSE](LICENSE) и на [сайте](https://github.com/dolinin236-hash/agentbridge-1c).
