@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dolinin236-hash/agentbridge-1c",
+  "title": "AgentBridge 1C",
+  "description": "Read-only MCP server for 1C:Enterprise: counterparties, stock, sales, debts.",
+  "repository": {
+    "url": "https://github.com/dolinin236-hash/agentbridge-1c",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "agentbridge-1c",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ONEC_BASE_URL",
+          "description": "1C HTTP service URL, e.g. http://1c-server/base/hs/agentbridge/",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "ONEC_TOKEN",
+          "description": "Token configured in the 1C HTTP service module (X-Bridge-Token)",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "AGENTBRIDGE_LICENSE_KEY",
+          "description": "License key for paid plans; empty means the free tier (200 calls/month)",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "AGENTBRIDGE_STATE_DIR",
+          "description": "Directory for usage.json and audit.jsonl (default ~/.agentbridge)",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

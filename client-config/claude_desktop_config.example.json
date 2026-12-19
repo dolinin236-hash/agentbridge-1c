@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "agentbridge-1c": {
+      "command": "python",
+      "args": ["C:/agentbridge-1c/bridge/mcp_server.py"],
+      "env": {
+        "ONEC_BASE_URL": "http://1c-server/base/hs/agentbridge/",
+        "ONEC_TOKEN": "ваш-токен-из-модуля-1С",
+        "AGENTBRIDGE_LICENSE_KEY": "AB1.ключ.подписи",
+        "AGENTBRIDGE_PUBLIC_KEY": "C:/agentbridge-1c/bridge/public_key.json",
+        "AGENTBRIDGE_STATE_DIR": "C:/agentbridge-1c/data/state"
+      }
+    }
+  }
+}
